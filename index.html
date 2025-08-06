@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Web App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <div id="logo-conatiner">
+                <h1>Weather App</h1>
+            </div>
+            <div id="input-container">
+                <input type="text" name="location" id="location-txt" placeholder="Enter location">
+                <button type="button" id="search-btn">Search</button>
+            </div>
+        </header>
+        <main id="main-content">
+            
+            <div id="info-container">
+                <h1 id="location-label"></h1>
+                <div id="temp card">
+                    <p>Temperature</p>
+                    <p id="temp-info"></p>
+                </div>
+                <div id="uindex card">
+                    <p>UV Index:</p>
+                    <p id="uvindex-info"></p>
+                </div>
+                <div id="condition card">
+                    <p>Condition</p>
+                    <p id="condition-info"></p>
+                </div>
+                <div id="timezone card">
+                    <p>Timezone</p>
+                    <p id="tz-info"></p>
+                </div>
+                <p id="desc-text"></p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
